@@ -2,7 +2,7 @@
 
 The Striso board has an audio output and can be directly connected to an amplifier or headphones. Any guitar amplifier or home audio system should work well.
 
-For a portable solution a bluetooth speaker (with aux in) is a good option. However, many bluetooth speakers are optimized for listening music, and have too high latency (also via aux) or power saving features which make them unsuitable as instrument speaker. Hence this overview.
+For a portable solution a bluetooth speaker (with aux in) is a good option. However, many bluetooth speakers are optimized for listening music, and have too high latency (even via aux) or power saving features which make them unsuitable as instrument speaker. Hence this overview.
 As the Striso board requires USB power, a speaker with powerbank feature is very useful, so no external powerbank is neccesary.
 Here is an overview of tested speakers, feel free to add your findings.
 
