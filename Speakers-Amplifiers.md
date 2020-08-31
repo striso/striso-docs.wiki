@@ -10,8 +10,8 @@ Here is an overview of tested speakers, feel free to add your findings.
 
 | Brand          | Name           | Price | Powerbank | Aux latency | Sound notifications         | Auto power down          | Power save resume                            | Notes                         |
 | -------------- | -------------- | ----- | --------- | ----------- | --------------------------- | ------------------------ | -------------------------------------------- | ----------------------------- |
-| Dali           | Katch          | €400  | yes       | 1.2ms       | on/off                      | 10 min                   | Barely audible tick                          |                               |
 | Minirigs       | Minirig 3      | £140  | yes       | 0.9ms       | BT on/off (can be disabled) | 30 min (can be disabled) | 425ms delay + 2.5s fade in (can be disabled) |                               |
+| Dali           | Katch          | €400  | yes       | 1.2ms       | on/off                      | 10 min                   | Barely audible tick                          |                               |
 | Minirigs       | Minirig Mini 2 | £100  | no        | 0.9ms       | BT on/off (can be disabled) | 30 min (can be disabled) |                                              |                               |
 | JBL            | Clip           |       |           |             |                             |                          |                                              | Quick test, seemed to work OK |
 |                |                |       |           |             |                             |                          |                                              |                               |
