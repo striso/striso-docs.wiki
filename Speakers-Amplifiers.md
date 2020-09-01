@@ -1,10 +1,12 @@
 # Speakers/Amplifiers
 
-The Striso board has an audio output and can be directly connected to an amplifier or headphones. Any guitar amplifier or home audio system should work well.
+The Striso board has an audio output and can be directly connected to an amplifier or headphones. Any guitar amplifier or home audio system should work well. However, many rechargeable (bluetooth) speakers have too much delay, even when using the aux jack. Besides the latency issue, power saving can be a problem as speakers might take too long to get back up, missing your first few notes after every break.
 
-For a portable solution a bluetooth speaker (with aux in) is a good option. However, many bluetooth speakers are optimized for listening music, and have too high latency (even via aux) or power saving features which make them unsuitable as instrument speaker. Hence this overview.
-As the Striso board requires USB power, a speaker with powerbank feature is very useful, so no external powerbank is neccesary.
-Here is an overview of tested speakers, feel free to add your findings.
+For a portable solution a bluetooth speaker with a power bank would be a great choice, so you won’t even need an external power bank to power the Striso board. I selected a couple of speakers and tested these. My personal favorite is the [Minirig 3](https://minirigs.co.uk/speakers/bluetooth-minirig-3). The Minirig is quite compact yet very loud, has an amazing bass for its size, a big accu and power bank function. It has a horrible power saving function, but luckily that can be turned off using a configuration app. The biggest downside is the quirky one-button interface, which makes its usage non-trivial.
+
+The more expensive [Dali Katch](https://www.dali-speakers.com/products/katch/dali-katch/) that you can see in some of my videos also works very well and has more intuitive buttons and connections, though the on-off sounds and 10 minute auto power down can be annoying at times.
+
+Below is an overview of tested speakers, feel free to add your own findings.
 
 ### Bluetooth speakers
 
